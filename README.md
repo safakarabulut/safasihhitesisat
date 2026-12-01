@@ -4,11 +4,11 @@ Bağcılar ve çevresinde sunulan tesisat hizmetleri için hazırlanmış, Türk
 
 ## Hizmetler
 
-- Su kaçağı tespiti ve onarımı
-- Sıhhi tesisat işleri
-- Tesisat montajı
-- Banyo bakım ve onarımı
-- Kat kaloriferi bakım ve onarımı
+- Su Kaçağı Tespiti ve Onarımı
+- Sıhhi Tesisat İşleri
+- Tesisat Montajı
+- Banyo Bakım ve Onarımı
+- Kat Kaloriferi Bakım ve Onarımı
 
 ## İletişim
 
